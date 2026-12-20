@@ -1,65 +1,56 @@
-# html-quicksnips README
+# HTML QuickSnips 🚀
 
-This is the README for your extension "html-quicksnips". After writing up a brief description, we recommend including the following sections.
+**Simple and useful HTML snippets for faster web development.**
 
-## Features
+HTML QuickSnips is a lightweight Visual Studio Code extension that helps developers write HTML faster using convenient shortcuts.
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+## ✨ Features
 
-For example if there is an image subfolder under your extension project workspace:
+- Quickly generate HTML5 boilerplate.
+- Insert commonly used HTML elements.
+- Create forms, buttons, tables and lists.
+- Navigate editable placeholders using Tab.
+- Improve your HTML development workflow.
 
-\!\[feature X\]\(images/feature-x.png\)
+## 📌 Available Snippets
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+| Prefix | Description |
+|---|---|
+| `!` | HTML5 Boilerplate |
+| `div` | HTML Div |
+| `a` | HTML Anchor |
+| `img` | HTML Image |
+| `btn` | HTML Button |
+| `input` | HTML Input |
+| `form` | HTML Form |
+| `ulist` | Unordered List |
+| `olist` | Ordered List |
+| `linkcss` | CSS Stylesheet Link |
+| `scriptjs` | JavaScript File Link |
+| `h1` | HTML Heading |
+| `para` | HTML Paragraph |
+| `section` | HTML Semantic Section |
+| `table` | HTML Table |
 
-## Requirements
+## 🛠️ How to Use
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+1. Open a `.html` file in VS Code.
+2. Type one of the available snippet prefixes.
+3. Press `Ctrl + Space` if suggestions don't appear.
+4. Select the desired snippet.
+5. Use Tab to navigate through editable placeholders.
 
-## Extension Settings
+## 📦 Installation
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
+Search for **HTML QuickSnips** in the Visual Studio Code Extensions Marketplace.
 
-For example:
+## 👨‍💻 Developer
 
-This extension contributes the following settings:
+**Anticoder03**
 
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+- GitHub: https://github.com/Anticoder03
+- Repository: https://github.com/Anticoder03/html-quicksnips
 
-## Known Issues
+## 📄 License
 
-Calling out known issues can help limit users opening duplicate issues against your extension.
-
-## Release Notes
-
-Users appreciate release notes as you update your extension.
-
-### 1.0.0
-
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
-
----
-
-## Working with Markdown
-
-You can author your README using Visual Studio Code.  Here are some useful editor keyboard shortcuts:
-
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux)
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux)
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+MIT License
