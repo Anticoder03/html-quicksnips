@@ -4,6 +4,10 @@
   "description": "Simple and useful HTML snippets for faster web development.",
   "version": "1.0.0",
   "publisher": "anticoder03",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Anticoder03/html-quicksnips.git"
+},
   "engines": {
     "vscode": "^1.150.0"
   },
