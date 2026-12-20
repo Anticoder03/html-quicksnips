@@ -1,0 +1,54 @@
+{
+  "name": "html-quicksnips",
+  "displayName": "HTML QuickSnips",
+  "description": "Simple and useful HTML snippets for faster web development.",
+  "version": "1.0.0",
+  "publisher": "anticoder03",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "keywords": [
+    "html",
+    "html5",
+    "snippets",
+    "boilerplate",
+    "web-development",
+    "frontend"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "html-quicksnips.helloWorld",
+        "title": "HTML QuickSnips: Hello World"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "html",
+        "path": "./snippets/html.json"
+      }
+    ]
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.150.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "24.x",
+    "eslint": "^10.5.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.0.0"
+  },
+  "overrides": {
+    "diff": "^8.0.4",
+    "serialize-javascript": "^7.0.6"
+  }
+}

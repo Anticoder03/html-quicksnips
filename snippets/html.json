@@ -1,0 +1,159 @@
+
+{
+    "HTML5 Boilerplate": {
+        "prefix": "!",
+        "body": [
+            "<!DOCTYPE html>",
+            "<html lang=\"en\">",
+            "<head>",
+            "    <meta charset=\"UTF-8\">",
+            "    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+            "    <title>${1:My Website}</title>",
+            "</head>",
+            "<body>",
+            "    ${2}",
+            "</body>",
+            "</html>"
+        ],
+        "description": "Generate HTML5 boilerplate"
+    },
+
+    "HTML Div": {
+        "prefix": "div",
+        "body": [
+            "<div class=\"${1:container}\">",
+            "    ${2}",
+            "</div>"
+        ],
+        "description": "Create a div element"
+    },
+
+    "HTML Anchor": {
+        "prefix": "a",
+        "body": [
+            "<a href=\"${1:#}\">${2:Click here}</a>"
+        ],
+        "description": "Create an anchor element"
+    },
+
+    "HTML Image": {
+        "prefix": "img",
+        "body": [
+            "<img src=\"${1:image.jpg}\" alt=\"${2:Image description}\">"
+        ],
+        "description": "Create an image element"
+    },
+
+    "HTML Button": {
+        "prefix": "btn",
+        "body": [
+            "<button type=\"${1:button}\" class=\"${2:btn}\">${3:Click me}</button>"
+        ],
+        "description": "Create a button"
+    },
+
+    "HTML Input": {
+        "prefix": "input",
+        "body": [
+            "<input type=\"${1:text}\" name=\"${2:name}\" placeholder=\"${3:Enter value}\">"
+        ],
+        "description": "Create an input element"
+    },
+
+    "HTML Form": {
+        "prefix": "form",
+        "body": [
+            "<form action=\"${1:#}\" method=\"${2:POST}\">",
+            "    ${3}",
+            "    <button type=\"submit\">Submit</button>",
+            "</form>"
+        ],
+        "description": "Create an HTML form"
+    },
+
+    "HTML Unordered List": {
+        "prefix": "ulist",
+        "body": [
+            "<ul>",
+            "    <li>${1:First item}</li>",
+            "    <li>${2:Second item}</li>",
+            "    <li>${3:Third item}</li>",
+            "</ul>"
+        ],
+        "description": "Create an unordered list"
+    },
+
+    "HTML Ordered List": {
+        "prefix": "olist",
+        "body": [
+            "<ol>",
+            "    <li>${1:First item}</li>",
+            "    <li>${2:Second item}</li>",
+            "</ol>"
+        ],
+        "description": "Create an ordered list"
+    },
+
+    "HTML CSS Link": {
+        "prefix": "linkcss",
+        "body": [
+            "<link rel=\"stylesheet\" href=\"${1:style.css}\">"
+        ],
+        "description": "Link an external CSS file"
+    },
+
+    "HTML JavaScript Link": {
+        "prefix": "scriptjs",
+        "body": [
+            "<script src=\"${1:script.js}\"></script>"
+        ],
+        "description": "Link an external JavaScript file"
+    },
+
+    "HTML Heading": {
+        "prefix": "h1",
+        "body": [
+            "<h1>${1:Your heading}</h1>"
+        ],
+        "description": "Create an H1 heading"
+    },
+
+    "HTML Paragraph": {
+        "prefix": "para",
+        "body": [
+            "<p>${1:Your paragraph}</p>"
+        ],
+        "description": "Create a paragraph"
+    },
+
+    "HTML Semantic Section": {
+        "prefix": "section",
+        "body": [
+            "<section class=\"${1:section}\">",
+            "    ${2}",
+            "</section>"
+        ],
+        "description": "Create a semantic section"
+    },
+
+    "HTML Table": {
+        "prefix": "table",
+        "body": [
+            "<table>",
+            "    <thead>",
+            "        <tr>",
+            "            <th>${1:Heading 1}</th>",
+            "            <th>${2:Heading 2}</th>",
+            "        </tr>",
+            "    </thead>",
+            "    <tbody>",
+            "        <tr>",
+            "            <td>${3:Data 1}</td>",
+            "            <td>${4:Data 2}</td>",
+            "        </tr>",
+            "    </tbody>",
+            "</table>"
+        ],
+        "description": "Create an HTML table"
+    }
+}
